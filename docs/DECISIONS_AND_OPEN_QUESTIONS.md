@@ -20,7 +20,7 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | PC/Steam | Deferred; not part of initial development focus |
 | Release monetisation | Version 1.0 intended to be free, with no ads or in-app purchases |
 | Career saves | Multiple independent saves, each with its own world state and progression |
-| Career routes | Driver and team principal/owner are part of the long-term vision; a separate team-principal career in V1.0 is still undecided |
+| Career routes | V1.0 includes Driver Career only; a separate playable Team Principal career is deferred to a later update |
 | Driver backgrounds | Different starting profiles, including budding, naturally talented and hardworking concepts |
 | Race participation | Players can drive or simulate races |
 | Simulation rewards | Simulation rewards should be somewhat lower, but the difference should be modest |
@@ -42,7 +42,7 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | V1.0 weather baseline | Dry-weather racing initially |
 | V1.0 racing features | Core driving, basic tyre grip/wear, first-person and third-person cameras, and driven or simulated races |
 | V1.0 career baseline | A complete driver career with progression and opportunities |
-| V1.0 team features | Basic team management, contracts and sponsorship are included in the balanced baseline |
+| V1.0 team features | Basic team management, contracts and sponsorship are included within Driver Career |
 | V1.0 lifestyle baseline | One compact explorable town with a limited set of lifestyle features |
 | V1.0 living world | Foundational AI driver/team changes and event-driven news |
 | Currency | One shared Credits currency system across all career modes initially; independent currency systems are deferred to a possible later update |
@@ -64,7 +64,6 @@ These are working recommendations, not final commitments:
 ## Open product questions
 
 ### V1.0 scope and career
-- Will V1.0 include a separate playable team-principal career, or only basic team-management features within the driver career? This is the remaining scope-critical decision.
 - What exact features make the compact town meaningful while keeping production manageable?
 - What is the minimum set of AI world changes required for V1.0?
 
@@ -133,7 +132,7 @@ These are working recommendations, not final commitments:
 
 ## Phase 0 status
 
-The balanced V1.0 baseline and shared Credits direction have been recorded. Phase 0 is ready for final owner review, but the separate team-principal career question remains open. Do not treat that mode as included in V1.0 unless the owner confirms it.
+**Complete.** The owner approved the Balanced V1.0 baseline and confirmed that V1.0 will include Driver Career with basic team management, but no separate playable Team Principal career. The shared Credits direction, platform intentions, graphics-first priority and production constraints are recorded. Remaining detailed design and technical questions are intentionally assigned to later phases.
 
 ## Change log
 
@@ -143,4 +142,5 @@ The balanced V1.0 baseline and shared Credits direction have been recorded. Phas
 | 2026-12-24 | Graphics-first visual priority recorded; Unity URP added as a preliminary research frontrunner only. |
 | 2026-12-24 | Balanced V1.0 baseline recorded: karting, OW4, four circuits, dry-weather start, driver career, basic team management, compact town and foundational living world. |
 | 2026-12-24 | Shared Credits currency across career modes confirmed; independent currency systems deferred. |
-| 2026-12-24 | Development constraints and remaining team-principal career scope question recorded. |
+| 2026-12-24 | Development constraints and production risks recorded. |
+| 2026-12-24 | Separate Team Principal career explicitly deferred from V1.0; Phase 0 marked complete. |
