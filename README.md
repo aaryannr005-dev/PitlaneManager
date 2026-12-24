@@ -8,7 +8,7 @@ Pitlane Manager is an ambitious single-player-first game concept built around th
 2. **Career and business** — build a career as a driver or team principal, negotiate contracts, manage teams, earn reputation and grow a racing organisation.
 3. **Lifestyle and exploration** — own homes and personal cars, explore a small living world, build businesses and experience the social side of motorsport.
 
-The initial release target is **Android and iOS**. PC development is deliberately deferred. Version 1.0 is intended to be free, with no advertisements or in-app purchases.
+The initial release target is **Android-first**, while preserving iOS as a planned target if the build workflow and publishing requirements are feasible. PC development is deliberately deferred. Version 1.0 is intended to be free, with no advertisements or in-app purchases.
 
 The project is currently in **planning and pre-production**. No game engine or production architecture has been approved, and no gameplay code has started.
 
@@ -20,6 +20,7 @@ The project is currently in **planning and pre-production**. No game engine or p
 - [Product roadmap](docs/PRODUCT_ROADMAP.md)
 - [Project rules](docs/PROJECT_RULES.md)
 - [Decisions and open questions](docs/DECISIONS_AND_OPEN_QUESTIONS.md)
+- [Engine research](docs/ENGINE_RESEARCH.md)
 
 ## Project status
 
@@ -28,8 +29,10 @@ The project is currently in **planning and pre-production**. No game engine or p
 | High-level vision | Established, subject to refinement |
 | Three core pillars | Established |
 | Detailed systems | Initial proposal; not fully approved |
-| Release scope | To be defined |
-| Engine and architecture | Undecided |
+| Release scope | Being narrowed; not final |
+| Visual priority | Graphics-first, confirmed |
+| Engine | Undecided; Unity URP is a preliminary research frontrunner, not a selection |
+| Technical benchmark | Planned for Phase 2; not run |
 | Repository | Created |
 | Gameplay code | Not started |
 | Store publishing | Not started |
