@@ -16,7 +16,7 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Project identity | Pitlane Manager is the current working title |
 | Product | Motorsport career, management and lifestyle simulator |
 | Core pillars | Motorsport; Career and business; Lifestyle and exploration |
-| Initial platforms | Android-first development; iOS remains a planned target subject to feasibility |
+| Initial platforms | Android and iOS are the intended initial platforms; Android is the first planned real-device benchmark target |
 | PC/Steam | Deferred; not part of initial development focus |
 | Release monetisation | Version 1.0 intended to be free, with no ads or in-app purchases |
 | Career saves | Multiple independent saves |
