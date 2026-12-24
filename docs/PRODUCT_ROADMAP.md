@@ -6,6 +6,8 @@ The roadmap is milestone-based, not date-based. No release date is promised. Eac
 
 Preserve the full three-pillar vision while proving a small, coherent experience first. Build the riskiest technical foundations early, especially mobile performance, driving physics, save integrity and the career simulation.
 
+The project owner's confirmed visual priority is **graphics-first**: visual quality and believable 3D vehicles/environments are major priorities. This does not remove the need for mobile performance, thermal limits, battery efficiency or broad device compatibility. Engine selection must therefore be based on measured visual quality and performance, not reputation alone.
+
 ## Phase 0 — Vision and project foundation
 **Outcome:** A clear, version-controlled project definition.
 
@@ -33,14 +35,23 @@ Preserve the full three-pillar vision while proving a small, coherent experience
 ## Phase 2 — Technical research and engine selection
 **Outcome:** An evidence-based technology decision.
 
-- Compare candidate engines for realistic 3D, mobile exports, input, UI, physics, tooling and licensing.
-- Benchmark a small representative scene on the available development laptop.
+- Compare Unity (with URP as the initial Unity candidate), Unreal Engine and Godot.
+- Evaluate visual quality for realistic-looking vehicles, circuits, lighting, materials and environments.
+- Compare mobile rendering paths: Unity URP, Unreal's mobile rendering options and Godot Mobile/Compatibility renderers. Do not assume desktop-only rendering features will be available or practical on phones.
+- Assess editor responsiveness and iteration speed on the project owner's actual laptop.
+- Review RAM, GPU memory, graphics API/driver compatibility, shader compilation, import times and build times.
+- Compare vehicle physics tooling, input, camera systems, UI, asset ecosystem, profiling, automation, documentation, licensing and costs.
+- Build the same small, controlled benchmark scene in the leading candidates after obtaining approval. It should include one representative fictional racing vehicle, a compact circuit, road/kerb materials, lighting and shadows, a follow camera, and basic acceleration, braking and steering.
+- Use the same or equivalent assets, resolution, scene complexity and visual targets where practical.
+- Record editor usability, visual result, frame rate, frame-time consistency, memory use, GPU/CPU load, thermal behaviour and Android build performance. Record settings and device details so results are reproducible.
+- Test on a real Android device as well as the development laptop. An editor-only result is insufficient.
 - Confirm Android and iOS build workflows and hardware requirements.
 - Investigate iOS signing/build requirements and access to suitable Mac/Xcode tooling.
-- Review asset pipeline, profiling and automated testing support.
 - Estimate storage, performance and development costs.
 
-**Exit criteria:** Engine selected with a documented rationale, known limitations and a tested mobile build path. Do not commit before the benchmark.
+**Preliminary direction:** Unity URP is the current research frontrunner because it appears to balance mobile rendering support and a manageable editor workflow better than a full high-end Unreal workflow on the available laptop. Godot remains the lightweight comparison candidate. Unreal remains in the shortlist because graphics quality is a top priority. This is not a selection and must be validated by the benchmark.
+
+**Exit criteria:** Engine selected with a documented rationale, known limitations and a tested mobile build path. Do not commit before the benchmark and owner approval.
 
 ## Phase 3 — Architecture and development environment
 **Outcome:** A reproducible project foundation.
