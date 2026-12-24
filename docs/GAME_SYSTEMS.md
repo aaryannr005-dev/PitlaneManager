@@ -6,7 +6,7 @@ This document is the initial systems map. It describes proposed responsibilities
 
 | System | Responsibility | Main dependencies |
 |---|---|---|
-| Save and profile | Multiple saves, settings, career identity, backups | Data model, persistence |
+| Save and profile | Multiple independent saves, settings, career identity, backups | Data model, persistence |
 | World clock and calendar | Days, weeks, seasons, event scheduling | Save state, event system |
 | Career state | Driver/owner status, career history, retirement transition | Save, calendar, economy |
 | Driver attributes | Skills, development, potential and experience | Training, race results |
@@ -16,7 +16,7 @@ This document is the initial systems map. It describes proposed responsibilities
 | AI drivers and teams | Independent careers, decisions, transfers and retirements | Calendar, contracts, race results |
 | Team operations | Team identity, entries, facilities, staff and objectives | Economy, contracts, events |
 | Contracts and market | Driver/staff offers, negotiation, terms and expiry | Reputation, finances, AI |
-| Economy and ledger | Credits, income, expenses, transactions and insolvency | All purchasable systems |
+| Economy and ledger | Shared Credits currency, income, expenses, balances and transactions | All purchasable systems |
 | Sponsorship | Sponsor offers, obligations, payouts and reputation | Team/driver reputation, calendar |
 | Reputation and respect | Public standing, trust, recognition and opportunities | Results, conduct, activities |
 | Lifestyle | Homes, personal cars, businesses and lifestyle rating | Economy, world, reputation |
@@ -38,7 +38,7 @@ The eventual data model should represent at least:
 - Championships, circuits, event formats and results.
 - Contracts, clauses, expiry dates and obligations.
 - Sponsors, agreements and payments.
-- Player and team financial ledgers.
+- Credits balances and financial ledgers.
 - Properties, personal vehicles and businesses.
 - Reputation, respect, lifestyle rating and relationships.
 - News, inbox messages, objectives and world events.
@@ -47,15 +47,18 @@ Use stable identifiers for entities. Avoid relying on display names as unique id
 
 ## 3. Economy design principles
 
-- Credits are the primary in-game money unit; final naming and presentation remain open.
-- Every transaction should be recorded in a ledger with a source, destination, amount and reason.
+- **Credits (CR)** is the working name for the primary in-game currency. The final name, icon and presentation can be decided during detailed design.
+- Version 1.0 uses one shared currency system across all career modes. Independent currency systems for different career modes are deferred to a possible later update.
+- Each save retains its own world state and progression. Shared currency means the same currency rules and denomination are used, not that balances are shared between separate save files.
+- Personal and team/business accounting may use separate balances or ledgers while still using Credits. This is an accounting distinction, not a second currency.
+- Potential income sources include race rewards, championship results, contracts, sponsorship and business revenue as those systems are introduced.
+- Potential expenses include entry fees, equipment, training, travel, team operations, facilities and lifestyle purchases as those systems are introduced.
+- Every transaction should be recorded with a source, destination, amount and reason.
 - Income and expenses must be understandable to the player.
-- Separate personal finances from team/business finances where the gameplay requires it.
-- Contracts and sponsorships are agreements with terms, not ordinary shop purchases.
 - Respect/reputation is earned, not directly bought.
 - Businesses can produce recurring revenue but also carry operating costs and risk.
-- Version 1.0 has no real-money purchases or advertisements.
-- Future monetisation, if any, must be isolated from the core economy and cannot be assumed.
+- Version 1.0 has no real-money purchases or advertisements. Credits are earned through gameplay.
+- Exact rewards, prices, starting balances, progression pacing and anti-exploit rules require Phase 1 design and later balancing.
 
 ## 4. Race outcome principles
 
@@ -84,19 +87,23 @@ Target believable, skill-based handling rather than claiming professional-grade 
 - Category-specific handling and rules.
 - Configurable driving assists and camera options.
 
+The V1.0 baseline prioritises core handling, basic tyre grip and wear, and dry-weather racing. More advanced physics and environmental effects can be added after the core model is proven.
+
 Physics should be developed and validated by vehicle category. A kart, oval stock car, GT car and high-downforce prototype should not feel identical.
 
 ## 6. Living-world simulation
 
 Use a controlled simulation of relevant drivers, teams, contracts and events. Not every NPC needs full simulation at all times. The implementation should prioritise meaningful world changes and mobile performance.
 
+The V1.0 baseline aims for foundational AI driver/team changes and event-driven news. Advanced multi-season economics and deep independent AI management can grow later.
+
 World events should produce structured facts that can be used by the news/inbox system. Avoid disconnected random news.
 
 ## 7. Mobile-first open world
 
-The first explorable town should be compact and purposeful. Prioritise:
-- A few meaningful locations.
-- Walk and drive controls.
+The first explorable town should be compact and purposeful. The balanced V1.0 baseline targets one small area with a few meaningful locations, walking and driving, and limited optional activities.
+
+Prioritise:
 - Stable performance on supported mobile devices.
 - Short travel distances and optional activities.
 - Responsive UI for touchscreens.
@@ -129,7 +136,7 @@ A sensible dependency order is:
 3. Basic race event and results.
 4. Driver attributes and race simulation.
 5. One complete driver career loop.
-6. Contracts, teams and economy.
+6. Contracts, basic team management and Credits economy.
 7. AI world simulation and dynamic news.
 8. A small open-world slice.
 9. Additional disciplines and expanded content.
