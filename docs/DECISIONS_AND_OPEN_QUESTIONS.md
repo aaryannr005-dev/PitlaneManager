@@ -16,7 +16,7 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Project identity | Pitlane Manager is the current working title |
 | Product | Motorsport career, management and lifestyle simulator |
 | Core pillars | Motorsport; Career and business; Lifestyle and exploration |
-| Initial platforms | Android and iOS |
+| Initial platforms | Android-first development; iOS remains a planned target subject to feasibility |
 | PC/Steam | Deferred; not part of initial development focus |
 | Release monetisation | Version 1.0 intended to be free, with no ads or in-app purchases |
 | Career saves | Multiple independent saves |
@@ -35,6 +35,7 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Open world | Small explorable starting town, with walking and personal-car driving |
 | Recognition | NPC recognition should respond to the player's reputation |
 | Driving direction | Realistic-feeling physics are desired, with arcade and realistic settings |
+| Visual priority | Graphics-first: visual quality and believable 3D vehicles/environments are a very high priority; mobile performance remains essential |
 | Multiplayer | Undecided |
 
 ## Proposed principles
@@ -47,6 +48,7 @@ These are working recommendations, not final commitments:
 - Use a small open-world area with purposeful locations.
 - Keep the economy understandable and record transactions.
 - Keep the first release scope smaller than the ultimate vision.
+- **Preliminary engine frontrunner:** Unity with the Universal Render Pipeline (URP), because it appears to offer a promising balance of mobile-oriented rendering features and development demands on the currently available laptop. This is a research recommendation only, not an engine selection.
 
 ## Open product questions
 
@@ -80,8 +82,9 @@ These are working recommendations, not final commitments:
 - How much of the town is available in the first release?
 
 ### Technology and production
-- Which engine best supports realistic 3D and mobile performance?
-- What minimum and recommended Android/iOS devices should be targeted?
+- Which engine best supports graphics-first 3D, mobile performance and the available development hardware?
+- Does Unity URP provide the best balance compared with Unreal Engine and Godot in a representative prototype?
+- What minimum and recommended Android devices should be targeted?
 - What Mac/Xcode access is available for iOS builds and publishing?
 - What is the actual budget for assets, hardware, developer accounts and services?
 - What development time and content scope are realistic?
@@ -108,3 +111,4 @@ These are working recommendations, not final commitments:
 | Date | Change |
 |---|---|
 | 2026-12-24 | Initial project direction and confirmed decisions recorded. |
+| 2026-12-24 | Graphics-first visual priority recorded; Unity URP added as a preliminary research frontrunner only. |
