@@ -8,7 +8,7 @@ Pitlane Manager is an ambitious single-player-first game concept built around th
 2. **Career and business** — build a career as a driver or team principal, negotiate contracts, manage teams, earn reputation and grow a racing organisation.
 3. **Lifestyle and exploration** — own homes and personal cars, explore a small living world, build businesses and experience the social side of motorsport.
 
-The initial release target is **Android-first**, while preserving iOS as a planned target if the build workflow and publishing requirements are feasible. PC development is deliberately deferred. Version 1.0 is intended to be free, with no advertisements or in-app purchases.
+The initial release targets **Android and iOS**. The engine research will test Android first while assessing the feasibility and requirements of iOS support. PC development is deliberately deferred. Version 1.0 is intended to be free, with no advertisements or in-app purchases.
 
 The project is currently in **planning and pre-production**. No game engine or production architecture has been approved, and no gameplay code has started.
 
