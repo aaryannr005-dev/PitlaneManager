@@ -9,25 +9,28 @@ Preserve the full three-pillar vision while proving a small, coherent experience
 The project owner's visual priority is **graphics-first**. Visual quality and believable 3D vehicles/environments are major priorities, while mobile performance, heat, battery and device compatibility remain hard constraints.
 
 ## Phase 0 — Vision and project foundation
-**Outcome:** A clear, version-controlled project definition and agreed first-release baseline.
+**Status: Complete.**
 
-- Establish vision, gameplay pillars, systems map, roadmap, project rules and decision log.
-- Record the balanced V1.0 scope and its exclusions.
-- Record development constraints, platform intentions, visual priority and economy direction.
-- Mark decisions as confirmed, proposed or undecided.
+**Outcome:** A clear, version-controlled project definition and owner-approved first-release baseline.
 
-**Exit criteria:** Core project documents are consistent and reviewed by the project owner. Any remaining scope-critical question is explicitly identified rather than silently assumed.
+- Established the vision, gameplay pillars, systems map, roadmap, project rules and decision log.
+- Recorded the balanced V1.0 scope and its exclusions.
+- Recorded development constraints, platform intentions, visual priority and economy direction.
+- Confirmed a Driver Career as the V1.0 career route; a separate Team Principal career is deferred.
+- Confirmed one shared Credits currency system across career modes initially.
+- Marked decisions as confirmed, proposed, deferred or undecided.
+
+**Exit review:** The owner selected the Balanced V1.0 direction and confirmed that a separate playable Team Principal career is deferred. Remaining detailed design questions are intentionally carried into Phase 1. No engine or implementation approach has been selected.
 
 ## Phase 1 — Game design specification
 **Outcome:** A detailed but prioritised game design document.
 
 - Define the complete V1.0 driver-career loop and race-weekend structure.
-- Resolve whether a separate playable team-principal career is included in V1.0 or deferred.
 - Define driver backgrounds, attributes, development and training limits.
 - Specify karting and Open Wheel 4 vehicles, race formats, circuits and progression.
 - Detail driving controls, assists, simulation outcomes and reward differences.
 - Design the shared Credits economy, transaction types, contracts, sponsors and reputation.
-- Define the minimum useful team-management feature set.
+- Define the minimum useful team-management feature set within Driver Career.
 - Define the compact town, locations, activities and lifestyle progression.
 - Specify foundational AI driver/team behaviour, calendar, news and inbox.
 - Define art direction, content-production approach and realistic asset requirements.
@@ -177,7 +180,7 @@ The project owner's visual priority is **graphics-first**. Visual quality and be
 
 Only after the initial release is stable should the project evaluate:
 - Additional racing disciplines and championships.
-- A separate full team-principal career if it is not included in V1.0.
+- A separate full team-principal career.
 - Expanded open-world locations and lifestyle systems.
 - More sophisticated physics and race strategy.
 - Advanced team ownership, staff and delegation.
