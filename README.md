@@ -31,7 +31,8 @@ The intended initial platforms are **Android and iOS**, with Android prioritised
 | Graphics priority | Confirmed |
 | Engine | Undecided; Unity URP is a preliminary research frontrunner only |
 | Technical benchmark | Planned for Phase 2; not run |
-| Phase 0 | Documentation baseline consolidated; final owner review remains |
+| Phase 0 | Complete: project foundation and balanced V1.0 baseline recorded |
+| Current phase | Phase 1: Game Design Specification |
 | Gameplay code | Not started |
 | Publishing | Not started |
 
@@ -43,12 +44,12 @@ The balanced baseline is intended to include:
 - Core driving, basic tyre grip and wear, first-person and third-person cameras.
 - Driven races and race simulation.
 - A complete driver-career progression loop.
-- Basic contracts, sponsorship and team management.
+- Basic contracts, sponsorship and team management within the driver career.
 - One compact explorable town with a limited lifestyle feature set.
 - A foundational living AI motorsport world.
 - One shared Credits currency system across career modes.
 
-A separate full team-principal career mode remains an explicit open scope decision. Basic team-management features within the driver career are included in the balanced baseline. See [V1.0 scope](docs/V1_SCOPE.md) for boundaries and exclusions.
+A separate playable Team Principal career is **not included in V1.0**. It remains a possible later addition. See [V1.0 scope](docs/V1_SCOPE.md) for boundaries and exclusions.
 
 ## Working principle
 
