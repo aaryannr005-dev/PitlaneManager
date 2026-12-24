@@ -19,16 +19,16 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Initial platforms | Android and iOS are the intended initial platforms; Android is the first planned real-device benchmark target |
 | PC/Steam | Deferred; not part of initial development focus |
 | Release monetisation | Version 1.0 intended to be free, with no ads or in-app purchases |
-| Career saves | Multiple independent saves |
-| Career routes | Driver and team principal/owner |
+| Career saves | Multiple independent saves, each with its own world state and progression |
+| Career routes | Driver and team principal/owner are part of the long-term vision; a separate team-principal career in V1.0 is still undecided |
 | Driver backgrounds | Different starting profiles, including budding, naturally talented and hardworking concepts |
 | Race participation | Players can drive or simulate races |
 | Simulation rewards | Simulation rewards should be somewhat lower, but the difference should be modest |
 | Camera | First-person and third-person options |
-| Team ownership | Players may own multiple teams |
-| Delegation | Owners may hire contracted team principals to manage individual teams |
-| Career retirement | Retired drivers may continue the save as managers or preserve their driver legacy |
-| World simulation | AI drivers and teams should evolve independently |
+| Team ownership | Players may own multiple teams in the long-term vision |
+| Delegation | Owners may hire contracted team principals to manage individual teams in the long-term vision |
+| Career retirement | Retired drivers may continue the save as managers or preserve their driver legacy; detailed transition rules remain open |
+| World simulation | AI drivers and teams should evolve independently in the long-term vision |
 | Lifestyle | Houses, personal cars, businesses and activities can affect lifestyle and/or finances |
 | Respect | Can be earned through achievements, conduct and activities such as charity |
 | Calendar | Time progresses through days, weeks and seasons |
@@ -36,7 +36,18 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Recognition | NPC recognition should respond to the player's reputation |
 | Driving direction | Realistic-feeling physics are desired, with arcade and realistic settings |
 | Visual priority | Graphics-first: visual quality and believable 3D vehicles/environments are a very high priority; mobile performance remains essential |
-| Multiplayer | Undecided |
+| V1.0 scope direction | **Balanced** |
+| V1.0 racing categories | Karting and fictional Open Wheel 4 |
+| V1.0 circuit target | Four fictional circuits |
+| V1.0 weather baseline | Dry-weather racing initially |
+| V1.0 racing features | Core driving, basic tyre grip/wear, first-person and third-person cameras, and driven or simulated races |
+| V1.0 career baseline | A complete driver career with progression and opportunities |
+| V1.0 team features | Basic team management, contracts and sponsorship are included in the balanced baseline |
+| V1.0 lifestyle baseline | One compact explorable town with a limited set of lifestyle features |
+| V1.0 living world | Foundational AI driver/team changes and event-driven news |
+| Currency | One shared Credits currency system across all career modes initially; independent currency systems are deferred to a possible later update |
+| Economy fairness | No real-money purchases or ads in V1.0; Credits are earned through gameplay |
+| Multiplayer | Not required for V1.0; remains undecided for the long-term product |
 
 ## Proposed principles
 
@@ -52,6 +63,11 @@ These are working recommendations, not final commitments:
 
 ## Open product questions
 
+### V1.0 scope and career
+- Will V1.0 include a separate playable team-principal career, or only basic team-management features within the driver career? This is the remaining scope-critical decision.
+- What exact features make the compact town meaningful while keeping production manageable?
+- What is the minimum set of AI world changes required for V1.0?
+
 ### Career and progression
 - Can a player change from driver to owner before formal retirement?
 - What exactly carries over when a driver retires and continues as a manager?
@@ -60,35 +76,41 @@ These are working recommendations, not final commitments:
 - What are the final attribute list and training limits?
 
 ### Racing
-- Which one discipline is the best first playable prototype?
-- Which categories and championships are essential for version 1.0?
-- What race formats, weekend structures and rules are required?
-- How much manual driving content is expected in the first release?
+- What race formats and weekend structures are required for V1.0?
+- What are the final layouts, identities and design requirements for the four circuits?
 - What is the target realism level for physics and damage?
 - How should assists, difficulty and reward scaling work?
+- Which karting and OW4 vehicle models and setup options are essential?
 
 ### Team and business
-- How many teams can a player own at once?
-- What decisions remain with the owner after hiring a team principal?
+- What is the minimum V1.0 team-management feature set?
 - How detailed should staff, facilities, contracts and sponsor obligations be?
-- How should insolvency, debt and recovery work?
+- How should insolvency, debt and recovery work in the long-term economy?
 - Can teams be sold, merged or closed?
+
+### Economy
+- What are the starting Credits balance, rewards, prices and progression pace?
+- Which income and expense types are included in V1.0?
+- Should personal and team finances use separate balances/ledgers while sharing Credits?
+- How should financial failure and recovery work?
 
 ### Lifestyle and world
 - What locations are essential in the first town?
 - How deep should walking and NPC interaction be?
 - Which personal car activities are supported?
 - How should lifestyle rating influence opportunities without becoming pay-to-win?
-- How much of the town is available in the first release?
+- Are businesses excluded from V1.0 or limited to a very small feature?
 
 ### Technology and production
 - Which engine best supports graphics-first 3D, mobile performance and the available development hardware?
 - Does Unity URP provide the best balance compared with Unreal Engine and Godot in a representative prototype?
 - What minimum and recommended Android devices should be targeted?
+- What exact CPU and MX230 VRAM configuration does the development laptop have?
 - What Mac/Xcode access is available for iOS builds and publishing?
 - What is the actual budget for assets, hardware, developer accounts and services?
 - What development time and content scope are realistic?
 - What save backup and cloud-save strategy, if any, is needed?
+- What visual art direction and asset-production workflow are achievable?
 
 ### Commercial and release
 - Which countries and languages are included at launch?
@@ -101,10 +123,17 @@ These are working recommendations, not final commitments:
 - Multiplayer and online racing.
 - PC/Steam port.
 - Post-launch advertisements or in-app purchases.
+- Independent currency systems for different career modes.
 - Cloud saves and online accounts.
 - Final game title, branding and trademark clearance.
 - Final engine and architecture.
-- Exact version 1.0 content list and release date.
+- Exact prices, rewards, starting balances and economy balance.
+- Final art direction and asset sourcing.
+- Release date and detailed supported-device list.
+
+## Phase 0 status
+
+The balanced V1.0 baseline and shared Credits direction have been recorded. Phase 0 is ready for final owner review, but the separate team-principal career question remains open. Do not treat that mode as included in V1.0 unless the owner confirms it.
 
 ## Change log
 
@@ -112,3 +141,6 @@ These are working recommendations, not final commitments:
 |---|---|
 | 2026-12-24 | Initial project direction and confirmed decisions recorded. |
 | 2026-12-24 | Graphics-first visual priority recorded; Unity URP added as a preliminary research frontrunner only. |
+| 2026-12-24 | Balanced V1.0 baseline recorded: karting, OW4, four circuits, dry-weather start, driver career, basic team management, compact town and foundational living world. |
+| 2026-12-24 | Shared Credits currency across career modes confirmed; independent currency systems deferred. |
+| 2026-12-24 | Development constraints and remaining team-principal career scope question recorded. |
