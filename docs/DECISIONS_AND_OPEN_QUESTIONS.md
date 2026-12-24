@@ -48,6 +48,26 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Currency | One shared Credits currency system across all career modes initially; independent currency systems are deferred to a possible later update |
 | Economy fairness | No real-money purchases or ads in V1.0; Credits are earned through gameplay |
 | Multiplayer | Not required for V1.0; remains undecided for the long-term product |
+| Standard Driver Career start | The standard route begins in karting; alternative established-junior starting scenarios may be offered with different attributes, reputation and finances |
+| Career progression | Opportunity-driven progression through scouting, applications and selection trials; promotions are not guaranteed by championship wins |
+| Career calendar | Player-controlled calendar advancement; AI world activity continues as time advances; no compulsory daily logins |
+| Race weekend | Preparation, practice, one timed qualifying session, race, post-race press conference, then results and progression; karting may be simplified |
+| Qualifying | One timed session per category; fastest driver starts first; no elimination qualifying in V1.0 |
+| Race-distance targets | Karting approximately 10–15 laps; OW4 approximately 20–25 laps, as initial design targets |
+| Season lengths | Karting 6 rounds; OW4 8 rounds |
+| Championship structure | Separate Drivers' and Teams' Championships per category; team points aggregate their drivers' results |
+| OW4 scoring | 2026 Formula 1 Grand Prix points scale (25-18-15-12-10-8-6-4-2-1); no fastest-lap bonus and no points outside the top 10 |
+| Championship tie-break | Most wins, then most second places, third places and subsequent finishing positions |
+| Karting grid | 16 drivers: seven conventional two-driver teams (14 drivers), one solo player privateer and one separate independent AI privateer |
+| Privateer relationship | Player and AI privateers are separate independent entries, not teammates; no ninth conventional team and no additional grid slots |
+| Reputation | One unified overall Reputation score covering standing with teams, sponsors, the public and individuals |
+| Contract offers | Multiple simultaneous offers may be compared; player may accept, reject, negotiate or wait, with offers at risk of expiry or withdrawal |
+| Contract principles | Salary, duration, bonuses, expectations and sponsorship obligations may be negotiated; leverage depends on reputation, performance and market demand |
+| Contract timing | Contracts may be signed during a season; renewals and transfers are expected mostly in the off-season |
+| Off-season | Contracts, applications, trials, training, finances, scouting and AI world developments are part of the off-season loop |
+| Career rewards | Performance-based Credits and Reputation for results and championship achievements; exact amounts remain for Economy Design |
+| AI motorsport world | AI drivers develop or decline; teams recruit, release and replace drivers; competitiveness and championship standings evolve |
+| Retirement continuity | Retirement may be voluntary or circumstance-driven; career history is preserved and the save continues; exact manager transition remains open |
 
 ## Proposed principles
 
@@ -80,12 +100,14 @@ These are working recommendations, not final commitments:
 - What is the target realism level for physics and damage?
 - How should assists, difficulty and reward scaling work?
 - Which karting and OW4 vehicle models and setup options are essential?
+- Which official karting championship scoring system should be used as the reference for the Karting points table?
 
 ### Team and business
 - What is the minimum V1.0 team-management feature set?
 - How detailed should staff, facilities, contracts and sponsor obligations be?
 - How should insolvency, debt and recovery work in the long-term economy?
 - Can teams be sold, merged or closed?
+- How should the two independent Karting privateer entries be represented in the Teams' Championship and team classification?
 
 ### Economy
 - What are the starting Credits balance, rewards, prices and progression pace?
@@ -134,6 +156,10 @@ These are working recommendations, not final commitments:
 
 **Complete.** The owner approved the Balanced V1.0 baseline and confirmed that V1.0 will include Driver Career with basic team management, but no separate playable Team Principal career. The shared Credits direction, platform intentions, graphics-first priority and production constraints are recorded. Remaining detailed design and technical questions are intentionally assigned to later phases.
 
+## Phase 1 status
+
+**Package 01: Core Career Loop approved.** The detailed owner-approved baseline is documented in `docs/design/CAREER_DESIGN.md`. The Karting privateer entries are independent; their Teams' Championship classification treatment remains open. Karting points-system research also remains open.
+
 ## Change log
 
 | Date | Change |
@@ -144,3 +170,4 @@ These are working recommendations, not final commitments:
 | 2026-12-24 | Shared Credits currency across career modes confirmed; independent currency systems deferred. |
 | 2026-12-24 | Development constraints and production risks recorded. |
 | 2026-12-24 | Separate Team Principal career explicitly deferred from V1.0; Phase 0 marked complete. |
+| 2026-12-24 | Phase 1 Package 01 Core Career Loop decisions approved and documented; Karting privateer entries confirmed as separate independent entries, with classification treatment left open. |
