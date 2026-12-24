@@ -31,7 +31,7 @@ The experience combines three connected pillars.
 - Allow a driver to retire and potentially continue the same world as a manager, subject to detailed design.
 - Simulate a living motorsport ecosystem in which AI drivers and teams also progress.
 
-A separate full team-principal career is part of the long-term vision. Whether it is a distinct playable career route in version 1.0 remains undecided. Basic team management is part of the balanced V1.0 baseline.
+A separate full Team Principal career is part of the long-term vision but is **deferred beyond V1.0**. The first release focuses on Driver Career, with basic team-management features within that experience.
 
 ### Lifestyle and exploration
 - Provide a small, carefully scoped, explorable starting town.
