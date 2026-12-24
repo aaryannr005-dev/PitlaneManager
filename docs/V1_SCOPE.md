@@ -1,7 +1,7 @@
 # Version 1.0 Scope
 
 **Scope direction:** Balanced  
-**Status:** Owner-selected baseline; detailed design remains for Phase 1  
+**Status:** Owner-approved baseline; detailed design remains for Phase 1  
 **Project:** Pitlane Manager (working title)
 
 This document defines the intended boundaries of the first public release. The long-term vision remains broader. A feature described as "foundational" or "basic" must still be coherent and enjoyable, but does not imply a fully simulated or highly detailed implementation.
@@ -65,8 +65,8 @@ This document defines the intended boundaries of the first public release. The l
 - A small set of upgrades or team-development choices.
 - Understandable income and operating expenses.
 
-### Explicitly unresolved
-A separate, fully playable team-principal career is part of the long-term vision, but its inclusion in V1.0 has not yet been confirmed. Do not silently treat basic team management inside the driver career as approval for a separate owner-mode career.
+### Confirmed V1.0 boundary
+A separate, fully playable Team Principal career is **not included in V1.0**. The first release focuses on the Driver Career, with basic team-management features available within that experience. A separate Team Principal career remains a possible later update and must be designed and approved separately.
 
 Advanced staff management, multiple team ownership, delegated team principals, deep facilities, complex corporate structures and large-scale team operations are later ambitions.
 
@@ -125,6 +125,7 @@ Lifestyle should enrich the career, not become a compulsory grind.
 
 ## 9. Explicit non-goals for V1.0
 
+- A separate playable Team Principal career.
 - Multiplayer or online racing.
 - PC/Steam release.
 - Every long-term racing discipline.
