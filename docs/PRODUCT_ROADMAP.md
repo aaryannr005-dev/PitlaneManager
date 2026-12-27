@@ -20,9 +20,9 @@ The project owner's visual priority is **graphics-first**. Visual quality and be
 - Confirmed one shared Credits currency system across career modes initially.
 - Marked decisions as confirmed, proposed, deferred or undecided.
 
-**Exit review:** The owner selected the Balanced V1.0 direction and confirmed that a separate playable Team Principal career is deferred. Remaining detailed design questions are intentionally carried into Phase 1. No engine or implementation approach has been selected.
-
 ## Phase 1 — Game design specification
+**Status: Design packages merged; formal owner review/approval remains the baseline gate.**
+
 **Outcome:** A detailed but prioritised game design document.
 
 - Define the complete V1.0 driver-career loop and race-weekend structure.
@@ -36,26 +36,28 @@ The project owner's visual priority is **graphics-first**. Visual quality and be
 - Define art direction, content-production approach and realistic asset requirements.
 - Separate V1.0 requirements from later ambitions and write acceptance criteria.
 
-**Exit criteria:** Every V1.0 system has a purpose, boundaries, inputs, outputs, dependencies and acceptance criteria.
+**Exit criteria:** Owner reviews and approves the merged design baseline; remaining proposals are accepted, revised or explicitly deferred.
 
-## Phase 2 — Technical research and engine selection
-**Outcome:** An evidence-based technology decision.
+## Phase 2 — Unity technical foundation and validation
+**Status: In progress. Unity selected by the project owner.**
 
-- Compare Unity (with URP as the initial Unity candidate), Unreal Engine and Godot.
-- Evaluate graphics quality for realistic-looking vehicles, circuits, lighting, materials and environments.
-- Compare mobile rendering paths and determine which visual features are sustainable on target phones.
-- Assess editor responsiveness and iteration speed on the actual development laptop.
-- Review RAM, GPU memory, graphics API/driver compatibility, shader compilation, import times and build times.
-- Compare vehicle physics tooling, input, camera systems, UI, asset ecosystem, profiling, automation, documentation, licensing and costs.
-- Build equivalent small benchmark scenes in leading candidates only after approval.
-- Test on the development laptop and at least one real Android device.
-- Confirm Android and iOS build workflows and hardware requirements.
-- Investigate iOS signing/build requirements and access to suitable Mac/Xcode tooling.
-- Estimate storage, performance and development costs.
+**Outcome:** A reproducible, validated Unity foundation for mobile-first development.
 
-**Preliminary direction:** Unity URP is a research frontrunner only. Godot remains the lightweight comparison candidate. Unreal remains in the shortlist because graphics quality is a top priority. No engine is selected until evidence is reviewed and the owner approves.
+- Use Unity as the selected engine; Unreal and Godot are no longer active candidates.
+- Evaluate Unity 6.7 LTS as the starting editor release.
+- Validate Universal Render Pipeline (URP) as the mobile-first rendering pipeline.
+- Verify the development laptop's exact CPU, GPU/VRAM, driver, Windows version, storage and thermal condition.
+- Install Unity and Android modules only when the owner initiates/approves installation.
+- Define the Unity project folder, asset organisation, Git ignore rules, visible meta files and text serialization.
+- Create a small, controlled test scene with one fictional vehicle, a circuit section, lighting, camera and basic controls.
+- Measure Editor responsiveness, import/shader compilation, CPU/GPU/RAM/VRAM use, frame time and thermal behaviour.
+- Build and test on at least one real Android device; emulator-only testing is insufficient.
+- Document Android build workflow, iOS/Mac/Xcode constraints, package compatibility, costs and risks.
+- Record the evidence and obtain owner approval of the technical baseline.
 
-**Exit criteria:** Engine selected with documented rationale, known limitations and a tested mobile build path. Do not commit before benchmark evidence and owner approval.
+**Current recommendations:** Unity 6.7 LTS for evaluation; URP as the initial rendering candidate; C# for gameplay and systems code. These recommendations do not imply that installation or benchmarking has happened.
+
+**Exit criteria:** Unity opens reliably; the chosen URP test project runs; a test scene is committed to GitHub; an Android development build runs on a real device; performance evidence and limitations are recorded; the owner approves the technical foundation.
 
 ## Phase 3 — Architecture and development environment
 **Outcome:** A reproducible project foundation.
