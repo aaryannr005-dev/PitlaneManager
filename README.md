@@ -19,7 +19,8 @@ The intended initial platforms are **Android and iOS**, with Android prioritised
 - [Product roadmap](docs/PRODUCT_ROADMAP.md)
 - [Project rules](docs/PROJECT_RULES.md)
 - [Decisions and open questions](docs/DECISIONS_AND_OPEN_QUESTIONS.md)
-- [Engine research](docs/ENGINE_RESEARCH.md)
+- [Engine research and validation](docs/ENGINE_RESEARCH.md)
+- [Unity technical foundation](docs/UNITY_TECHNICAL_FOUNDATION.md)
 
 ## Project status
 
@@ -27,12 +28,12 @@ The intended initial platforms are **Android and iOS**, with Android prioritised
 |---|---|
 | High-level vision and three pillars | Established |
 | V1.0 direction | Balanced scope selected; see V1.0 scope |
-| V1.0 detailed boundaries | Baseline documented; some design details remain for Phase 1 |
-| Graphics priority | Confirmed |
-| Engine | Undecided; Unity URP is a preliminary research frontrunner only |
-| Technical benchmark | Planned for Phase 2; not run |
-| Phase 0 | Complete: project foundation and balanced V1.0 baseline recorded |
-| Current phase | Phase 1: Game Design Specification |
+| Phase 0 | Complete |
+| Phase 1 | Design specification merged; owner review/approval remains the formal baseline gate |
+| Engine | **Unity selected by the project owner** |
+| Rendering pipeline | URP recommended; hardware validation pending |
+| Editor version | Unity 6.7 LTS recommended for evaluation; installation not yet verified |
+| Technical benchmark | Phase 2 in progress; no laptop or Android benchmark has been run |
 | Gameplay code | Not started |
 | Publishing | Not started |
 
@@ -53,4 +54,4 @@ A separate playable Team Principal career is **not included in V1.0**. It remain
 
 ## Working principle
 
-Build a coherent, enjoyable and technically achievable game in small verified stages. Preserve the long-term vision, but do not attempt to implement every feature in the first release. No engine, production architecture, release date or commercial commitment is approved. See [Project Rules](docs/PROJECT_RULES.md) for approval, cost, quality and AI-agent boundaries.
+Build a coherent, enjoyable and technically achievable game in small verified stages. Preserve the long-term vision, but do not attempt to implement every feature in the first release. Unity is the selected engine; renderer, architecture and performance targets must be validated before production development. See [Project Rules](docs/PROJECT_RULES.md) for approval, cost, quality and AI-agent boundaries.

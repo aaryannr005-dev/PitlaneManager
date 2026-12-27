@@ -68,18 +68,21 @@ This is the project's decision log and uncertainty register. Update it whenever 
 | Career rewards | Performance-based Credits and Reputation for results and championship achievements; exact amounts remain for Economy Design |
 | AI motorsport world | AI drivers develop or decline; teams recruit, release and replace drivers; competitiveness and championship standings evolve |
 | Retirement continuity | Retirement may be voluntary or circumstance-driven; career history is preserved and the save continues; exact manager transition remains open |
+| Game engine | **Unity selected by the project owner on 2026-12-27.** Unreal Engine and Godot are no longer active engine candidates. |
+| Unity rendering pipeline | URP is the recommended starting candidate for mobile; final selection depends on prototype validation. |
+| Unity editor version | Unity 6.7 LTS is recommended for initial evaluation; installation and package compatibility have not yet been verified. |
 
 ## Proposed principles
 
 These are working recommendations, not final commitments:
 - Build a compact vertical slice before expanding content.
-- Use one shared cross-platform codebase if engine research supports it.
+- Use one shared cross-platform codebase.
 - Keep the initial experience single-player-first and avoid online dependencies.
 - Make simulation a legitimate progression path.
 - Use a small open-world area with purposeful locations.
 - Keep the economy understandable and record transactions.
 - Keep the first release scope smaller than the ultimate vision.
-- **Preliminary engine frontrunner:** Unity with the Universal Render Pipeline (URP), because it appears to offer a promising balance of mobile-oriented rendering features and development demands on the currently available laptop. This is a research recommendation only, not an engine selection.
+- Use a Unity URP mobile-first rendering approach unless the technical benchmark reveals a material blocker.
 
 ## Open product questions
 
@@ -123,15 +126,15 @@ These are working recommendations, not final commitments:
 - Are businesses excluded from V1.0 or limited to a very small feature?
 
 ### Technology and production
-- Which engine best supports graphics-first 3D, mobile performance and the available development hardware?
-- Does Unity URP provide the best balance compared with Unreal Engine and Godot in a representative prototype?
-- What minimum and recommended Android devices should be targeted?
-- What exact CPU and MX230 VRAM configuration does the development laptop have?
+- What exact CPU model and MX230 VRAM configuration does the development laptop have?
+- Which Android phone will be used for the first real-device benchmark?
+- What minimum Android device and sustained frame-rate target should V1.0 support?
 - What Mac/Xcode access is available for iOS builds and publishing?
 - What is the actual budget for assets, hardware, developer accounts and services?
 - What development time and content scope are realistic?
 - What save backup and cloud-save strategy, if any, is needed?
 - What visual art direction and asset-production workflow are achievable?
+- Does URP meet the project's visual target while remaining stable on the available laptop and Android test device?
 
 ### Commercial and release
 - Which countries and languages are included at launch?
@@ -147,18 +150,22 @@ These are working recommendations, not final commitments:
 - Independent currency systems for different career modes.
 - Cloud saves and online accounts.
 - Final game title, branding and trademark clearance.
-- Final engine and architecture.
+- Final URP configuration and performance budgets.
 - Exact prices, rewards, starting balances and economy balance.
 - Final art direction and asset sourcing.
 - Release date and detailed supported-device list.
 
 ## Phase 0 status
 
-**Complete.** The owner approved the Balanced V1.0 baseline and confirmed that V1.0 will include Driver Career with basic team management, but no separate playable Team Principal career. The shared Credits direction, platform intentions, graphics-first priority and production constraints are recorded. Remaining detailed design and technical questions are intentionally assigned to later phases.
+**Complete.** The owner approved the Balanced V1.0 baseline and confirmed that V1.0 will include Driver Career with basic team management, but no separate playable Team Principal career. The shared Credits direction, platform intentions, graphics-first priority and production constraints are recorded.
 
 ## Phase 1 status
 
-**Package 01: Core Career Loop approved.** The detailed owner-approved baseline is documented in `docs/design/CAREER_DESIGN.md`. The Karting privateer entries are independent; their Teams' Championship classification treatment remains open. Karting points-system research also remains open.
+**Design specification merged to main.** Package 01 Core Career Loop was owner-approved. The remaining design packages are merged as a draft specification and still require the formal owner review/approval gate. Karting privateer classification treatment and Karting scoring research remain open.
+
+## Phase 2 status
+
+**In progress.** Unity is selected. Unity 6.7 LTS and URP are the current recommendations for evaluation. No Unity installation, project creation, laptop benchmark or Android build has yet been completed.
 
 ## Change log
 
@@ -171,3 +178,4 @@ These are working recommendations, not final commitments:
 | 2026-12-24 | Development constraints and production risks recorded. |
 | 2026-12-24 | Separate Team Principal career explicitly deferred from V1.0; Phase 0 marked complete. |
 | 2026-12-24 | Phase 1 Package 01 Core Career Loop decisions approved and documented; Karting privateer entries confirmed as separate independent entries, with classification treatment left open. |
+| 2026-12-27 | Owner selected Unity; URP and Unity 6.7 LTS recorded as recommendations pending hands-on validation. |
