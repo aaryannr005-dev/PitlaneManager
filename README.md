@@ -29,11 +29,11 @@ The intended initial platforms are **Android and iOS**, with Android prioritised
 | V1.0 direction | Balanced scope selected; see V1.0 scope |
 | V1.0 detailed boundaries | Baseline documented; some design details remain for Phase 1 |
 | Graphics priority | Confirmed |
-| Engine | Undecided; Unity URP is a preliminary research frontrunner only |
-| Technical benchmark | Planned for Phase 2; not run |
+| Engine | Unity 6.7 LTS (`6000.7.1f1`), URP `17.7.0` (active prototype) |
+| Technical benchmark | Desktop manual Play Mode verified (Sprint 01); Android device benchmark pending |
 | Phase 0 | Complete: project foundation and balanced V1.0 baseline recorded |
-| Current phase | Phase 1: Game Design Specification |
-| Gameplay code | Not started |
+| Current phase | Sprint 01 (First Playable Kart & Visual Prototype 01) complete on `development/first-playable-kart` |
+| Gameplay code | Sprint 01 implemented and manually verified in Unity Play Mode |
 | Publishing | Not started |
 
 ## V1.0 at a glance

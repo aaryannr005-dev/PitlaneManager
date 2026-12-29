@@ -171,3 +171,4 @@ These are working recommendations, not final commitments:
 | 2026-12-24 | Development constraints and production risks recorded. |
 | 2026-12-24 | Separate Team Principal career explicitly deferred from V1.0; Phase 0 marked complete. |
 | 2026-12-24 | Phase 1 Package 01 Core Career Loop decisions approved and documented; Karting privateer entries confirmed as separate independent entries, with classification treatment left open. |
+| 2026-12-29 | Sprint 01 (First Playable Kart & Visual Prototype 01) implemented on `development/first-playable-kart` (Unity `6000.7.1f1`, URP `17.7.0`) and manually verified in Unity Play Mode. Frictionless chassis `PhysicsMaterial`, `FreezeRotationX \| FreezeRotationZ` constraint, and reverse dead-zone/`W+S` priority fixes applied; `KartHandlingConfig` set to `20 m/s` forward, `8 m/s` reverse, `16` accel, `24` brake, `2` downforce. |

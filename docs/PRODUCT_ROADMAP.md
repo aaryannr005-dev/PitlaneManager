@@ -79,6 +79,28 @@ The project owner's visual priority is **graphics-first**. Visual quality and be
 
 **Exit criteria:** Driving is responsive, understandable, stable and performant enough to continue.
 
+### Sprint 01 — First Playable Kart & Visual Prototype 01
+**Status: Implemented and manually verified in Unity Play Mode** (branch `development/first-playable-kart`, Unity `6000.7.1f1`, URP `17.7.0`, Input System `6.7.0`, uGUI `2.7.0`).
+
+- **Confirmed working features (manual Play Mode validation by project owner):**
+  - Forward acceleration and top-speed control.
+  - Braking and reverse gear, with `W + S` braking priority.
+  - Steering, front-wheel steer animation, 4-wheel spin, and steering wheel rotation (`KartVisualController`).
+  - Third-person follow camera (`KartFollowCamera`) with damping and speed FOV kick.
+  - High-contrast outlined Speed and FPS HUD (`SpeedDisplay`, `FpsMonitor`).
+  - Original racing kart model (`KartModelBuilder`) and outdoor club karting circuit (`CircuitEnvironmentBuilder`: asphalt, grass, kerbs, pit lane/canopy, barriers, catch fencing, trees, shrubs, lighting).
+- **Physics issues discovered and resolved:**
+  1. *~4 km/h speed cap & reverse stall:* `PlayerKart`'s `BoxCollider` had no `PhysicsMaterial`, so default PhysX static/dynamic friction (`0.6`) combined with `downforce = 4` resisted `KartController`'s acceleration and reverse forces. Fixed by assigning a frictionless `PhysicsMaterial` (`dynamicFriction = 0`, `staticFriction = 0`, `frictionCombine = Minimum`) at runtime in `KartController.Awake()`.
+  2. *Pitch/roll tipping risk:* `Rigidbody` had unconstrained rotation. Fixed by setting `FreezeRotationX | FreezeRotationZ` in `KartController.Awake()`.
+  3. *Reverse transition & `W + S` priority:* Added a `0.2 m/s` reverse dead-zone, clamped per-step braking/reverse acceleration, and required `Throttle <= 0.01f` before engaging reverse.
+- **Final handling configuration (`game/Assets/_Project/Vehicle/KartHandlingConfig.asset`):**
+  - Maximum forward speed: `20 m/s` (`72 km/h`)
+  - Maximum reverse speed: `8 m/s` (`28.8 km/h`)
+  - Acceleration: `16`
+  - Braking: `24`
+  - Downforce: `2`
+- **Validation note:** Verified manually in Unity Editor Play Mode. No automated Edit Mode / Play Mode test suite has been executed yet (Batch Mode returned exit code `198` under the MSIX Unity Hub licensing context), and no Android build or Samsung Galaxy A54 5G benchmark has been run (`AndroidPlayer` module not yet installed).
+
 ## Phase 5 — Race event and simulation
 **Outcome:** A complete race event that can be driven or simulated.
 
